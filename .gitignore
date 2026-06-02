@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env
+
+# Jupyter Notebooks checkpoints
+.ipynb_checkpoints/
+
+# Model artifacts
+models/*.keras
+models/*.h5
+models/*.pb
+models/saved_model/
+
+# Data
+data/raw/
+data/processed/
+*.csv
+*.npy
+
+# Results / outputs
+results/logs/
+results/logs_finetune/
+results/*.png
+results/*.csv
+*.png
+*.jpg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
